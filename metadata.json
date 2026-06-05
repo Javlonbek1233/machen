@@ -1,0 +1,8 @@
+{
+  "name": "Aether Coffee Lounge",
+  "description": "An immersive, futuristic luxury coffee lounge featuring a molecular menu, a custom AI coffee synthesizer, real-time lounge ambient mood controllers, and an interactive high-tech brewing simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
